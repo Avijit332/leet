@@ -13,6 +13,7 @@
 | [0006-zigzag-conversion](https://github.com/Avijit332/leet/tree/main/0006-zigzag-conversion/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/Avijit332/leet/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0010-regular-expression-matching](https://github.com/Avijit332/leet/tree/main/0010-regular-expression-matching/) | Hard |
+| [0058-length-of-last-word](https://github.com/Avijit332/leet/tree/main/0058-length-of-last-word/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
