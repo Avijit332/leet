@@ -44,6 +44,7 @@
 | [0118-pascals-triangle](https://github.com/Avijit332/leet/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/Avijit332/leet/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Avijit332/leet/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0136-single-number](https://github.com/Avijit332/leet/tree/main/0136-single-number/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -104,4 +105,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Avijit332/leet/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0136-single-number](https://github.com/Avijit332/leet/tree/main/0136-single-number/) | Easy |
 <!---LeetCode Topics End-->
