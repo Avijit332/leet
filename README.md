@@ -20,6 +20,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Avijit332/leet/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/Avijit332/leet/tree/main/0010-regular-expression-matching/) | Hard |
 | [0118-pascals-triangle](https://github.com/Avijit332/leet/tree/main/0118-pascals-triangle/) | Easy |
+| [0119-pascals-triangle-ii](https://github.com/Avijit332/leet/tree/main/0119-pascals-triangle-ii/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -38,6 +39,7 @@
 | [0011-container-with-most-water](https://github.com/Avijit332/leet/tree/main/0011-container-with-most-water/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Avijit332/leet/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0118-pascals-triangle](https://github.com/Avijit332/leet/tree/main/0118-pascals-triangle/) | Easy |
+| [0119-pascals-triangle-ii](https://github.com/Avijit332/leet/tree/main/0119-pascals-triangle-ii/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
