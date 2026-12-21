@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Avijit332/leet/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/Avijit332/leet/tree/main/0011-container-with-most-water/) | Medium |
+| [0125-valid-palindrome](https://github.com/Avijit332/leet/tree/main/0125-valid-palindrome/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -14,6 +15,7 @@
 | [0008-string-to-integer-atoi](https://github.com/Avijit332/leet/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0010-regular-expression-matching](https://github.com/Avijit332/leet/tree/main/0010-regular-expression-matching/) | Hard |
 | [0058-length-of-last-word](https://github.com/Avijit332/leet/tree/main/0058-length-of-last-word/) | Easy |
+| [0125-valid-palindrome](https://github.com/Avijit332/leet/tree/main/0125-valid-palindrome/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
