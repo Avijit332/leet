@@ -18,6 +18,7 @@
 | [0010-regular-expression-matching](https://github.com/Avijit332/leet/tree/main/0010-regular-expression-matching/) | Hard |
 | [0058-length-of-last-word](https://github.com/Avijit332/leet/tree/main/0058-length-of-last-word/) | Easy |
 | [0125-valid-palindrome](https://github.com/Avijit332/leet/tree/main/0125-valid-palindrome/) | Easy |
+| [0168-excel-sheet-column-title](https://github.com/Avijit332/leet/tree/main/0168-excel-sheet-column-title/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -34,6 +35,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/Avijit332/leet/tree/main/0007-reverse-integer/) | Medium |
+| [0168-excel-sheet-column-title](https://github.com/Avijit332/leet/tree/main/0168-excel-sheet-column-title/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
